@@ -2,6 +2,10 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) (MAJOR.MINOR.PATCH). Istoricul complet al versiunilor anterioare este în secțiunea „Istoric / Changelog” din [README.ro.md](README.ro.md).
 
+## 2.4.0 — 2026-11-29
+
+- Nou: rezumat vizibil „Ce vede platforma / ce rămâne local” (8 limbi), cu marcaj „fragil” și data ultimei verificări (2026-11-29, doar teste automate cu înlocuitor local al archive.org; serviciul real nu a fost încercat). Fără cereri noi de rețea; test nou `tests/platform-summary.test.mjs`.
+
 ## 2.3.3 — 2026-11-19
 
 - La 320 px: lista de sortare nu mai provoacă derulare orizontală în spaniolă și portugheză, iar câmpul de căutare nu mai iese din cardul său în nicio limbă (constatat de bateria adversarială din 19 noiembrie 2026, verificat înainte/după)
