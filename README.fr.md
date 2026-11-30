@@ -104,3 +104,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf
 ## Résumé
 
 Un navigateur non officiel, en un seul fichier, pour les API publiques de recherche et de métadonnées de l'Internet Archive (interface en 8 langues) : recherche par collection, déposant, créateur ou sujet, filtres, aperçu des documents dans un lecteur intégré, export des favoris en JSON. Il ne contacte qu'archive.org (qui voit votre IP et vos requêtes) ; il ne stocke localement que votre liste de favoris (localStorage) et n'a aucun outil d'analyse. Ce n'est pas un outil de recherche dans les archives du web (Wayback). Licence : MIT (voir LICENSE).
+
+## Collections choisies du domaine public (2.4.0)
+
+- Une ligne « Collections choisies (domaine public) » avec `librivoxaudio` et `gutenberg`, dont la description sur archive.org déclare explicitement le domaine public (vérifié le 2026-11-29 ; date affichée dans l’application). Prelinger, NASA, Met, BHL et Flickr Commons ne sont pas inclus (pas de déclaration explicite). Aucune requête au chargement. Textes nouveaux : traductions assistées par IA.

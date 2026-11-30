@@ -120,3 +120,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 ## Summary
 
 A single-file, unofficial browser for the Internet Archive's public search and metadata APIs (8 UI languages): search by collection, uploader, creator or subject, filter, preview items in an embedded player, export favorites as JSON. It contacts only archive.org (which sees your IP and queries); it stores only your favorites list locally (localStorage) and has no analytics. It is not a web-archive (Wayback) search tool. License: MIT (see LICENSE).
+
+## Curated public-domain collections (2.4.0)
+
+- A row “Curated collections (public domain)” next to the examples with two collections: `librivoxaudio` and `gutenberg`. **Selection rule:** only collections whose own description on archive.org (metadata API) says explicitly that they are public domain; checked on 2026-11-29 (LibriVox: “in the public domain in the USA”; Project Gutenberg: “in the public domain”; both exist and return results in the advanced search). The last-verified date is shown in the app. The statement is the collection’s own, not a legal verification: items may differ and status varies by country. Prelinger, NASA, Met Museum, BHL and Flickr Commons were checked and **not** included: their metadata has no explicit public-domain/CC statement (BHL mixes public domain and Creative Commons). Clicking a chip is the usual search (one request to archive.org, only on click); nothing new at load. New texts in fr/it/es/pt/de/hu are AI-assisted translations. Test: `tests/curated.test.mjs`.

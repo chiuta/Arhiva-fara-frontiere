@@ -104,3 +104,7 @@ Alexio — Alexandru-Ionuț Chiuță, contatto: alexio@trom.tf
 ## Riepilogo
 
 Un browser non ufficiale, in un unico file, per le API pubbliche di ricerca e metadati di Internet Archive (interfaccia in 8 lingue): ricerca per collezione, uploader, creatore o argomento, filtri, anteprima degli elementi in un player incorporato, esportazione dei preferiti in JSON. Contatta solo archive.org (che vede il tuo IP e le tue query); memorizza in locale soltanto l'elenco dei preferiti (localStorage) e non ha statistiche. Non è uno strumento di ricerca negli archivi web (Wayback). Licenza: MIT (vedi LICENSE).
+
+## Collezioni selezionate di pubblico dominio (2.4.0)
+
+- Una riga «Collezioni selezionate (pubblico dominio)» con `librivoxaudio` e `gutenberg`, la cui descrizione su archive.org dichiara esplicitamente il pubblico dominio (verificato il 2026-11-29; data mostrata nell’app). Prelinger, NASA, Met, BHL e Flickr Commons non sono inclusi (nessuna dichiarazione esplicita). Nessuna richiesta al caricamento. Testi nuovi: traduzioni assistite da IA.

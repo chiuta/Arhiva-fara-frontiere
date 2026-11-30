@@ -104,3 +104,7 @@ Alexio — Alexandru-Ionuț Chiuță, elérhetőség: alexio@trom.tf
 ## Összefoglaló
 
 Nem hivatalos, egyfájlos böngésző az Internet Archive nyilvános kereső- és metaadat-API-jaihoz (8 felületi nyelv): keresés gyűjtemény, feltöltő, alkotó vagy téma szerint, szűrők, az elemek előnézete beágyazott lejátszóban, a kedvencek exportálása JSON-ként. Csak az archive.org-gal létesít kapcsolatot (amely látja az IP-címedet és a lekérdezéseidet); helyben csak a kedvencek listáját tárolja (localStorage), és nincs analitikája. Nem webarchívumokban (Wayback) kereső eszköz. Licenc: MIT (lásd LICENSE).
+
+## Válogatott közkincs gyűjtemények (2.4.0)
+
+- „Válogatott gyűjtemények (közkincs)” sor a `librivoxaudio` és a `gutenberg` gyűjteménnyel, amelyek archive.org-os leírása kifejezetten közkincsnek mondja őket (ellenőrizve: 2026-11-29; a dátum az alkalmazásban látható). A Prelinger, NASA, Met, BHL és Flickr Commons nem szerepel (nincs kifejezett nyilatkozat). Betöltéskor nincs kérés. Az új szövegek MI-támogatott (gépi) fordítások.

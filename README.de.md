@@ -104,3 +104,7 @@ Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf
 ## Zusammenfassung
 
 Ein inoffizieller Einzeldatei-Browser für die öffentlichen Such- und Metadaten-APIs des Internet Archive (Oberfläche in 8 Sprachen): Suche nach Sammlung, Uploader, Urheber oder Thema, Filter, Vorschau der Objekte in einem eingebetteten Player, Export der Favoriten als JSON. Er kontaktiert nur archive.org (das deine IP und deine Anfragen sieht); er speichert lokal nur deine Favoritenliste (localStorage) und hat keine Analytik. Er ist kein Werkzeug zur Suche in Webarchiven (Wayback). Lizenz: MIT (siehe LICENSE).
+
+## Ausgewählte gemeinfreie Sammlungen (2.4.0)
+
+- Eine Zeile „Ausgewählte Sammlungen (gemeinfrei)“ mit `librivoxaudio` und `gutenberg`, deren Beschreibung auf archive.org ausdrücklich Gemeinfreiheit angibt (geprüft am 2026-11-29; Datum in der App sichtbar). Prelinger, NASA, Met, BHL und Flickr Commons fehlen (keine ausdrückliche Angabe). Keine Anfrage beim Laden. Neue Texte: KI-gestützte (automatische) Übersetzungen.

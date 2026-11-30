@@ -5,6 +5,7 @@ Format: [SemVer](https://semver.org/lang/ro/) (MAJOR.MINOR.PATCH). Istoricul com
 ## 2.4.0 — 2026-11-29
 
 - Nou: rezumat vizibil „Ce vede platforma / ce rămâne local” (8 limbi), cu marcaj „fragil” și data ultimei verificări (2026-11-29, doar teste automate cu înlocuitor local al archive.org; serviciul real nu a fost încercat). Fără cereri noi de rețea; test nou `tests/platform-summary.test.mjs`.
+- Nou: rând „Colecții curate (domeniu public)”: `librivoxaudio` și `gutenberg`, doar colecții a căror descriere pe archive.org declară explicit domeniul public; data verificării (2026-11-29) afișată în aplicație. Prelinger, NASA, Met, BHL, Flickr Commons verificate și excluse (fără declarație explicită). Test: `tests/curated.test.mjs`.
 
 ## 2.3.3 — 2026-11-19
 
