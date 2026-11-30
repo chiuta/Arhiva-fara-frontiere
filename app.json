@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "arhiva-fara-frontiere",
   "name": "Arhiva fără frontiere — răsfoiește Archive.org fără cont",
-  "version": "2.3.3",
-  "updated": "2026-11-22",
+  "version": "2.3.4",
+  "updated": "2026-11-30",
   "description": "Răsfoiește colecții, autori și încărcări publice de pe Internet Archive (archive.org) într-un singur fișier HTML, în 8 limbi. Neoficial; cererile merg direct la archive.org.",
   "egress": [
     {
@@ -37,8 +37,8 @@
     "arhiva-ff-lectura-v1",
     "arhiva-ff-recente-v1"
   ],
-  "sizeBytes": 768576,
-  "sha256": "9fd6d880deb40b5c7cd3fc7b88331d67fe1efa1b32c42898687623fa8aa4d063",
+  "sizeBytes": 790456,
+  "sha256": "43af9e003a354138e6e26399c8899511ff992fc24acaa55cd725ced3a80718f2",
   "csp": {
     "present": true,
     "directives": {
@@ -92,7 +92,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.1",
+    "version": "1.8.2",
     "modules": [
       "core",
       "store",
