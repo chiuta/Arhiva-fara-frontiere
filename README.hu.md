@@ -63,7 +63,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg egy böngészőben. Internet n�
 
 ## Licenc
 
-MIT — lásd a [LICENSE](LICENSE) fájlt.
+Apache-2.0 — lásd a [LICENSE](LICENSE) fájlt.
 
 ## Előzmények / Changelog
 
@@ -103,4 +103,4 @@ Alexio — Alexandru-Ionuț Chiuță, elérhetőség: alexio@trom.tf
 
 ## Összefoglaló
 
-Nem hivatalos, egyfájlos böngésző az Internet Archive nyilvános kereső- és metaadat-API-jaihoz (8 felületi nyelv): keresés gyűjtemény, feltöltő, alkotó vagy téma szerint, szűrők, az elemek előnézete beágyazott lejátszóban, a kedvencek exportálása JSON-ként. Csak az archive.org-gal létesít kapcsolatot (amely látja az IP-címedet és a lekérdezéseidet); helyben csak a kedvencek listáját tárolja (localStorage), és nincs analitikája. Nem webarchívumokban (Wayback) kereső eszköz. Licenc: MIT (lásd LICENSE).
+Nem hivatalos, egyfájlos böngésző az Internet Archive nyilvános kereső- és metaadat-API-jaihoz (8 felületi nyelv): keresés gyűjtemény, feltöltő, alkotó vagy téma szerint, szűrők, az elemek előnézete beágyazott lejátszóban, a kedvencek exportálása JSON-ként. Csak az archive.org-gal létesít kapcsolatot (amely látja az IP-címedet és a lekérdezéseidet); helyben csak a kedvencek listáját tárolja (localStorage), és nincs analitikája. Nem webarchívumokban (Wayback) kereső eszköz. Licenc: Apache-2.0 (lásd LICENSE).

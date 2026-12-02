@@ -69,7 +69,7 @@ Descarcă `index.html` și deschide-l în browser. Nu funcționează fără inte
 
 ## Licență
 
-MIT — vezi fișierul [LICENSE](LICENSE).
+Apache-2.0 — vezi fișierul [LICENSE](LICENSE).
 
 ## Istoric / Changelog
 
@@ -119,4 +119,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 
 ## Rezumat
 
-Un navigator neoficial într-un singur fișier pentru API-urile publice de căutare și metadate ale Internet Archive (interfață în 8 limbi): căutare după colecție, încărcător, creator sau subiect, filtrare, previzualizarea elementelor într-un player încorporat, export al favoritelor ca JSON. Contactează doar archive.org (care vede adresa ta IP și interogările); stochează local doar lista de favorite (localStorage) și nu are analitice. Nu este un instrument de căutare în arhive web (Wayback). Licență: MIT (vezi LICENSE).
+Un navigator neoficial într-un singur fișier pentru API-urile publice de căutare și metadate ale Internet Archive (interfață în 8 limbi): căutare după colecție, încărcător, creator sau subiect, filtrare, previzualizarea elementelor într-un player încorporat, export al favoritelor ca JSON. Contactează doar archive.org (care vede adresa ta IP și interogările); stochează local doar lista de favorite (localStorage) și nu are analitice. Nu este un instrument de căutare în arhive web (Wayback). Licență: Apache-2.0 (vezi LICENSE).

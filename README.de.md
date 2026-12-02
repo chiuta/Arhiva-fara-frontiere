@@ -63,7 +63,7 @@ Lade `index.html` herunter und öffne sie in einem Browser. Ohne Internet funkti
 
 ## Lizenz
 
-MIT — siehe Datei [LICENSE](LICENSE).
+Apache-2.0 — siehe Datei [LICENSE](LICENSE).
 
 ## Verlauf / Changelog
 
@@ -103,4 +103,4 @@ Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf
 
 ## Zusammenfassung
 
-Ein inoffizieller Einzeldatei-Browser für die öffentlichen Such- und Metadaten-APIs des Internet Archive (Oberfläche in 8 Sprachen): Suche nach Sammlung, Uploader, Urheber oder Thema, Filter, Vorschau der Objekte in einem eingebetteten Player, Export der Favoriten als JSON. Er kontaktiert nur archive.org (das deine IP und deine Anfragen sieht); er speichert lokal nur deine Favoritenliste (localStorage) und hat keine Analytik. Er ist kein Werkzeug zur Suche in Webarchiven (Wayback). Lizenz: MIT (siehe LICENSE).
+Ein inoffizieller Einzeldatei-Browser für die öffentlichen Such- und Metadaten-APIs des Internet Archive (Oberfläche in 8 Sprachen): Suche nach Sammlung, Uploader, Urheber oder Thema, Filter, Vorschau der Objekte in einem eingebetteten Player, Export der Favoriten als JSON. Er kontaktiert nur archive.org (das deine IP und deine Anfragen sieht); er speichert lokal nur deine Favoritenliste (localStorage) und hat keine Analytik. Er ist kein Werkzeug zur Suche in Webarchiven (Wayback). Lizenz: Apache-2.0 (siehe LICENSE).

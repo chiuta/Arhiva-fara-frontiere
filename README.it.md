@@ -63,7 +63,7 @@ Scarica `index.html` e aprilo in un browser. Non funziona senza Internet (tutti 
 
 ## Licenza
 
-MIT — vedi il file [LICENSE](LICENSE).
+Apache-2.0 — vedi il file [LICENSE](LICENSE).
 
 ## Cronologia / Changelog
 
@@ -103,4 +103,4 @@ Alexio — Alexandru-Ionuț Chiuță, contatto: alexio@trom.tf
 
 ## Riepilogo
 
-Un browser non ufficiale, in un unico file, per le API pubbliche di ricerca e metadati di Internet Archive (interfaccia in 8 lingue): ricerca per collezione, uploader, creatore o argomento, filtri, anteprima degli elementi in un player incorporato, esportazione dei preferiti in JSON. Contatta solo archive.org (che vede il tuo IP e le tue query); memorizza in locale soltanto l'elenco dei preferiti (localStorage) e non ha statistiche. Non è uno strumento di ricerca negli archivi web (Wayback). Licenza: MIT (vedi LICENSE).
+Un browser non ufficiale, in un unico file, per le API pubbliche di ricerca e metadati di Internet Archive (interfaccia in 8 lingue): ricerca per collezione, uploader, creatore o argomento, filtri, anteprima degli elementi in un player incorporato, esportazione dei preferiti in JSON. Contatta solo archive.org (che vede il tuo IP e le tue query); memorizza in locale soltanto l'elenco dei preferiti (localStorage) e non ha statistiche. Non è uno strumento di ricerca negli archivi web (Wayback). Licenza: Apache-2.0 (vedi LICENSE).

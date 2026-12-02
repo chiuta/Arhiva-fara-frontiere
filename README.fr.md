@@ -63,7 +63,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur. Il ne fonctionne pas
 
 ## Licence
 
-MIT — voir le fichier [LICENSE](LICENSE).
+Apache-2.0 — voir le fichier [LICENSE](LICENSE).
 
 ## Historique / Changelog
 
@@ -103,4 +103,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf
 
 ## Résumé
 
-Un navigateur non officiel, en un seul fichier, pour les API publiques de recherche et de métadonnées de l'Internet Archive (interface en 8 langues) : recherche par collection, déposant, créateur ou sujet, filtres, aperçu des documents dans un lecteur intégré, export des favoris en JSON. Il ne contacte qu'archive.org (qui voit votre IP et vos requêtes) ; il ne stocke localement que votre liste de favoris (localStorage) et n'a aucun outil d'analyse. Ce n'est pas un outil de recherche dans les archives du web (Wayback). Licence : MIT (voir LICENSE).
+Un navigateur non officiel, en un seul fichier, pour les API publiques de recherche et de métadonnées de l'Internet Archive (interface en 8 langues) : recherche par collection, déposant, créateur ou sujet, filtres, aperçu des documents dans un lecteur intégré, export des favoris en JSON. Il ne contacte qu'archive.org (qui voit votre IP et vos requêtes) ; il ne stocke localement que votre liste de favoris (localStorage) et n'a aucun outil d'analyse. Ce n'est pas un outil de recherche dans les archives du web (Wayback). Licence : Apache-2.0 (voir LICENSE).

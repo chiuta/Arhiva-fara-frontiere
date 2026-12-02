@@ -63,7 +63,7 @@ Descarregue `index.html` e abra-o num navegador. Não funciona sem internet (tod
 
 ## Licença
 
-MIT — consulte o ficheiro [LICENSE](LICENSE).
+Apache-2.0 — consulte o ficheiro [LICENSE](LICENSE).
 
 ## Histórico / Changelog
 
@@ -103,4 +103,4 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumo
 
-Um explorador não oficial, num único ficheiro, para as APIs públicas de pesquisa e metadados do Internet Archive (interface em 8 idiomas): pesquisa por coleção, uploader, criador ou assunto, filtros, pré-visualização dos itens num leitor incorporado, exportação dos favoritos em JSON. Contacta apenas o archive.org (que vê o seu IP e as suas consultas); guarda localmente apenas a lista de favoritos (localStorage) e não tem análise de utilização. Não é uma ferramenta de pesquisa em arquivos da web (Wayback). Licença: MIT (consulte LICENSE).
+Um explorador não oficial, num único ficheiro, para as APIs públicas de pesquisa e metadados do Internet Archive (interface em 8 idiomas): pesquisa por coleção, uploader, criador ou assunto, filtros, pré-visualização dos itens num leitor incorporado, exportação dos favoritos em JSON. Contacta apenas o archive.org (que vê o seu IP e as suas consultas); guarda localmente apenas a lista de favoritos (localStorage) e não tem análise de utilização. Não é uma ferramenta de pesquisa em arquivos da web (Wayback). Licença: Apache-2.0 (consulte LICENSE).
