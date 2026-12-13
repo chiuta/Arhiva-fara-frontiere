@@ -2,6 +2,11 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) (MAJOR.MINOR.PATCH). Istoricul complet al versiunilor anterioare este în secțiunea „Istoric / Changelog” din [README.ro.md](README.ro.md).
 
+## Neversionat — 2026-12 (îmbunătățiri)
+
+- Accesibilitate: suport pentru modul cu culori forțate (Windows High Contrast): butoanele de mod/faceta selectate, butoanele ghost active și rezultatul activ din cititor folosesc `Highlight`/`HighlightText`; inel de focalizare vizibil.
+- Teste: `tests/forced-colors.test.mjs`.
+
 ## 2.3.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
