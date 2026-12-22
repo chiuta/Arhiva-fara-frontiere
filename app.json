@@ -37,13 +37,13 @@
     "arhiva-ff-lectura-v1",
     "arhiva-ff-recente-v1"
   ],
-  "sizeBytes": 822983,
-  "sha256": "00caab57b51f60372681c71ebc67cfc49b2e906058a372d85ff6376239d94d05",
+  "sizeBytes": 825421,
+  "sha256": "a3f97ddc46c67ef6260d483e6d1d8997d90dcc6fa6111b03f7303def69614102",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×9",
+      "script-src": "sha256×10",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' https://archive.org https://*.archive.org data:",
       "connect-src": "https://archive.org https://*.archive.org",
