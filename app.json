@@ -37,8 +37,8 @@
     "arhiva-ff-lectura-v1",
     "arhiva-ff-recente-v1"
   ],
-  "sizeBytes": 825422,
-  "sha256": "65d87bb7150295e9dfbda7a4b535ee87e77b15f2f9d7c638b8362cf93a795039",
+  "sizeBytes": 825415,
+  "sha256": "ff3bd2add6f4c7c491d6a1598864e1eb4ce8930058c4ce1c8f4105ce7b112f12",
   "csp": {
     "present": true,
     "directives": {
