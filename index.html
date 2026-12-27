@@ -8009,7 +8009,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 ;(function(){var T=window.FFF&&window.FFF.texturi;if(T&&T.configure)T.configure({"m":"parchment","a":1,"seed":7,"p":"leather"});})();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-gNINOYkxOY2cZ18e0ZocbGlNFxKqubRy+FO661+BVjQ=' 'sha256-yrOsVConn6uGIckcf65INQ+yexrZf6GF/PyVTjcM5yo=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-ewAe+eAJgNQtn1MmfOpToZcGZ5n8ewF7vrsFSJ8iSgs=' 'sha256-Z/qRf3/Ry+Ej48xcI4+858wAa4OEkQ30jeHQpAy5z+o=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' https://archive.org https://*.archive.org data:; connect-src https://archive.org https://*.archive.org; frame-src https://archive.org https://*.archive.org; base-uri 'none'; form-action 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-gNINOYkxOY2cZ18e0ZocbGlNFxKqubRy+FO661+BVjQ=' 'sha256-yrOsVConn6uGIckcf65INQ+yexrZf6GF/PyVTjcM5yo=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-u8KfGDe3FPCYq1DwltH3NUH3H+pLbxcKV0hfNtDGmEA=' 'sha256-Z/qRf3/Ry+Ej48xcI4+858wAa4OEkQ30jeHQpAy5z+o=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' https://archive.org https://*.archive.org data:; connect-src https://archive.org https://*.archive.org; frame-src https://archive.org https://*.archive.org; base-uri 'none'; form-action 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
 <meta name="application-version" content="2.4.1">
 <meta name="last-updated" content="2026-12-27">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -10449,6 +10449,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
   }
   function rememberSearch(v){
     v = String(v || '').trim().slice(0,120); if (!v) return;
+    loadRecent();
     recent = [v].concat(recent.filter(function(x){ return x.toLowerCase() !== v.toLowerCase(); })).slice(0,8);
     try { localStorage.setItem(RECENT_KEY, JSON.stringify(recent)); } catch(e) { /* doar în memorie */ }
     renderRecent();
@@ -10474,9 +10475,25 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
       });
     } catch(e) { /* date corupte: ignorate */ }
   }
+  // Recitește lista din stocare (altă filă poate s-o fi schimbat). Fără stocare, rămâne cea din memorie.
+  function syncFavorites(){
+    try { localStorage.getItem(FAV_KEY); } catch(e) { return; }
+    state.favorites.clear();
+    loadFavorites();
+  }
   function updateFavoritesCount(){
-    saveFavorites();
     qs('#favoritesToggleBtn').textContent = t('favoritesBtn', { n: state.favorites.size });
+  }
+  function applyFavoritesChange(){
+    updateFavoritesCount();
+    updateModalFavButton();
+    qsa('.card[data-identifier] .fav-btn').forEach(function(b){
+      var has = state.favorites.has(b.closest('.card').getAttribute('data-identifier'));
+      b.textContent = has ? '★' : '☆';
+      b.dataset.fav = has ? 'true' : 'false';
+      b.setAttribute('aria-label', has ? t('favRemoveAria') : t('favAddAria'));
+    });
+    if (state.showFavoritesOnly) renderFavoritesView();
   }
   function updateModalFavButton(){
     var btn = qs('#modalFavBtn');
@@ -10486,6 +10503,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
   }
   function toggleFavorite(doc, btnEl){
     var wasFav = state.favorites.has(doc.identifier);
+    syncFavorites();
     if (wasFav) {
       state.favorites.delete(doc.identifier);
     } else {
@@ -10495,6 +10513,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
       });
     }
     var nowFav = !wasFav;
+    saveFavorites();
     updateFavoritesCount();
     if (btnEl) {
       btnEl.textContent = nowFav ? '★' : '☆';
@@ -10602,10 +10621,12 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
         var arr = Array.isArray(data) ? data : (Array.isArray(data.favorites) ? data.favorites : null);
         if (!arr) throw new Error('format necunoscut');
         var added = 0;
+        syncFavorites();
         arr.slice(0, 5000).forEach(function(item){
           var clean = sanitizeFavorite(item);
           if (clean) { state.favorites.set(clean.identifier, clean); added++; }
         });
+        saveFavorites();
         updateFavoritesCount();
         if (state.showFavoritesOnly) renderFavoritesView();
         setLastStatus(function(){ return t('statusFavoritesImported', { n: added }); }, 'info');
@@ -10644,9 +10665,14 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
   function readingsSave(){
     try { localStorage.setItem(RD_KEY, JSON.stringify({ v: 1, items: readings })); } catch(e) { /* doar în memorie */ }
   }
+  function readingsSync(){
+    try { localStorage.getItem(RD_KEY); } catch(e) { return; }
+    readingsLoad();
+  }
   function readingFind(id){ for (var i = 0; i < readings.length; i++) if (readings[i].id === id) return readings[i]; return null; }
   function readingTouch(){
     if (!reader.id || !reader.secs.length) return;
+    readingsSync();
     var r = readingFind(reader.id);
     if (!r) { r = { id: reader.id }; readings.unshift(r); }
     r.t = reader.title; r.p = reader.pos; r.n = reader.secs.length; r.m = reader.marks.slice(0, 100); r.u = Date.now();
@@ -10674,7 +10700,8 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
       var fg = document.createElement('button'); fg.type = 'button'; fg.className = 'rl-forget';
       fg.textContent = t('readerListForget'); fg.setAttribute('aria-label', t('readerListForgetAria', { title: r.t || r.id }));
       fg.addEventListener('click', function(){
-        readings = readings.filter(function(x){ return x !== r; });
+        readingsSync();
+        readings = readings.filter(function(x){ return x.id !== r.id; });
         if (reader.id === r.id) { reader.marks = []; reader.pos = 0; }
         readingsSave(); readingCount();
       });
@@ -11169,6 +11196,11 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
   function init(){
     loadFavorites();
     loadRecent();
+    window.addEventListener('storage', function(e){
+      if (e.key === null || e.key === FAV_KEY) { syncFavorites(); applyFavoritesChange(); }
+      if (e.key === null || e.key === RD_KEY) { readingsSync(); readingCount(); }
+      if (e.key === null || e.key === RECENT_KEY) loadRecent();
+    });
     qs('#clearRecentBtn').addEventListener('click', clearRecent);
     updateFavoritesCount();
     qs('#searchForm').addEventListener('submit', handleSearchSubmit);
